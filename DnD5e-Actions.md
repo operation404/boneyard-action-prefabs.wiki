@@ -71,6 +71,12 @@ class SavingThrow extends Roll5E {
      * @param {boolean} [data.print]
      */
     constructor(data) 
+
+    static options = {
+        get type() {
+            return Object.keys(CONFIG.DND5E.abilities);
+        },
+    };
 }
 
 // Example SavingThrow
@@ -98,6 +104,12 @@ class AbilityCheck extends Roll5E {
      * @param {boolean} [data.print]
      */
     constructor(data) 
+
+    static options = {
+        get type() {
+            return Object.keys(CONFIG.DND5E.abilities);
+        },
+    };
 }
 
 // Example AbilityCheck
@@ -124,6 +136,12 @@ class SkillCheck extends Roll5E {
      * @param {boolean} [data.print]
      */
     constructor(data) 
+
+    static options = {
+        get type() {
+            return Object.keys(CONFIG.DND5E.skills);
+        },
+    };
 }
 
 // Example SkillCheck
