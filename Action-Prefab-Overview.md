@@ -1,3 +1,9 @@
+- [The Action Prefab API](#the-action-prefab-api)
+- [Creating and Using Actions](#creating-and-using-actions)
+- [Action Prefab Permissions](#action-prefab-permissions)
+
+***
+
 ## The Action Prefab API
 
 The Action Prefabs API is accessible through the global object `Boneyard.ActionPrefabs`. It possesses 5 fields: `create`, `options`, `register`, `resolve`, and `types`.
