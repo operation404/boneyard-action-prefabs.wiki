@@ -1,4 +1,5 @@
 - [Action Prefab Overview](https://github.com/operation404/boneyard-action-prefabs/wiki/Action-Prefab-Overview)
-- [Generic Actions]()
+- [Generic Actions](https://github.com/operation404/boneyard-action-prefabs/wiki/Generic-Actions)
 - Specific Systems:
-  - [DnD5e Actions]()
+  - [DnD5e Actions](https://github.com/operation404/boneyard-action-prefabs/wiki/DnD5e-Actions)
+- [Example Macros]()
